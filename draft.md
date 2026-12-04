@@ -1,4 +1,4 @@
-Hello! this is a rough draft of the book I'm writing. I published it in the hopes of getting a bit of feedback. it is (obviosly) incomplete. please leave a comment with any feedback you have. i'm new to github, so i'm not even sure if this should be a concern, but please don't do anything with this, like copying a bit of it. thanks, I hope you like it.
+Hello! this is a rough draft of the book I'm writing. I published it in the hopes of getting a bit of feedback. it is (obviosly) incomplete. please leave a comment in the discussions tab with any feedback you have. i'm new to github, so i'm not even sure if this should be a concern, but please don't do anything with this, like copying a bit of it. thanks, I hope you like it.
 
 Life as I knew it ended when I was dragged into a century old war, but that's a long story, and if I'm going to tell you that, I'll have to start at the very beginning. It was just another gloomy day, as I made my way to the park, like I did on every Saturday. Not for any particular reason, just because that's what I did on Saturdays. As I got there, it began to drizzle. By the time I had made it twenty feet in my dash for the pavilion, it started pouring. This alone was not odd. What was odd was the man sprinting from the woods, on a collision course with me. When we got to the point where our paths crossed he shouted, “You need to trust me. Follow me.”
 
@@ -743,4 +743,4 @@ She scooped what looked like ground beef into the bowls, one by one. It was abou
 
 "oh. I didn't know she started in pheonix cabin." 
 
-by this point, we were already at the cabins. "well, I'm going to go feed Volan. See ya later."
+by this point, we were already at the cabins. "well, I'm going to go feed Volan. talk to you later."
